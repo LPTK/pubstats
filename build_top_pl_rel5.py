@@ -55,7 +55,10 @@ def aggregate_authors(publications, faculty, dblp_affiliations):
             yearly_totals[name][publication.year] += 1
             yearly_relative[name][publication.year] += 1 / relative_denominator
 
-    eligible = [name for name, total in totals.items() if total > 2]
+    eligible = [
+        name for name, total in totals.items()
+        if total > 2 and name in faculty
+    ]
     current_year = max(year for name in eligible for year in yearly_totals[name])
     first_recent_year = current_year - 4
     rankings = []
@@ -97,8 +100,9 @@ def render_markdown(rankings, metadata, first_year, current_year):
         '',
         f'Source: [{SOURCE_URL}]({SOURCE_URL})',
         '',
-        ('Generated from the local PL publication data. Job titles link to the '
-         'webpage where the title was verified.'),
+        ('Generated from the local PL publication data. Ranking candidates are '
+         'limited to the local CSRankings faculty roster. Job titles link to '
+         'the webpage where the title was verified.'),
         '',
         '## Top 50 by relative publication count in the last 5 years',
         '',

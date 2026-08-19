@@ -2,7 +2,7 @@
 
 Source: [https://nebelwelt.net/pubstats/top-authors-sys_pl.html](https://nebelwelt.net/pubstats/top-authors-sys_pl.html)
 
-Generated from the local PL publication data. Job titles link to the webpage where the title was verified.
+Generated from the local PL publication data. Ranking candidates are limited to the local CSRankings faculty roster. Job titles link to the webpage where the title was verified.
 
 ## Top 50 by relative publication count in the last 5 years
 
@@ -33,30 +33,30 @@ Sorted by the `Rel5` column descending, then by `22-26` descending, then by name
 | 21 | Thomas W. Reps | University of Wisconsin-Madison | [J. Barkley Rosser Professor & Rajiv and Ritu Batra Chair Emeritus](https://pages.cs.wisc.edu/~reps/reps-cv.pdf) | 50 | 14 | 6.83 |
 | 22 | Zhong Shao 0001 | Yale University | [Thomas L. Kempner Professor of Computer Science](https://engineering.yale.edu/research-and-faculty/faculty-directory/zhong-shao) | 43 | 12 | 6.67 |
 | 23 | Gilles Barthe | Max Planck Institute for Security and Privacy | [Scientific Director](https://www.mpi-sp.org/barthe) | 30 | 9 | 6.50 |
-| 24 | Jules Jacobs | Jane Street | [Visiting Researcher](https://julesjacobs.com/) | 10 | 9 | 6.50 |
-| 25 | Shriram Krishnamurthi | Brown University | [Professor of Computer Science](https://cs.brown.edu/people/faculty/sk/) | 21 | 9 | 6.50 |
-| 26 | Qirun Zhang | Georgia Institute of Technology | [Catherine M. and James E. Allchin Early Career Associate Professor](https://faculty.cc.gatech.edu/~qzhang414/) | 18 | 9 | 6.33 |
-| 27 | Umang Mathur 0001 | National University of Singapore | [Presidential Young Professor (Assistant Professor)](https://www.comp.nus.edu.sg/~umathur/) | 17 | 12 | 6.28 |
-| 28 | Philipp Schuster | University of Tübingen | [Researcher](https://se.informatik.uni-tuebingen.de/team/schuster/) | 13 | 9 | 6.00 |
-| 29 | Konstantinos Mamouras | Rice University | [Assistant Professor of Computer Science](https://profiles.rice.edu/faculty/konstantinos-mamouras) | 11 | 7 | 6.00 |
-| 30 | Roland Meyer 0001 | TU Braunschweig | [Professor](https://www.tu-braunschweig.de/tcs/team/meyer) | 9 | 7 | 6.00 |
-| 31 | Dana Drachsler-Cohen | Technion | [Associate Professor, Faculty of Electrical and Computer Engineering](https://ddana.net.technion.ac.il/) | 6 | 6 | 6.00 |
-| 32 | P. Madhusudan | University of Illinois Urbana-Champaign | [Professor, Computer Science](https://ece.illinois.edu/about/directory/faculty/madhu) | 25 | 9 | 5.67 |
-| 33 | Martin T. Vechev | ETH Zurich | [Full Professor of Computer Science](https://inf.ethz.ch/people/person-detail.mvechev.html) | 51 | 7 | 5.67 |
-| 34 | Azadeh Farzan | University of Toronto | [Professor](https://www.cs.toronto.edu/~azadeh/) | 18 | 8 | 5.50 |
-| 35 | François Pottier | Inria | [Senior Researcher](https://gallium.inria.fr/~fpottier/) | 23 | 7 | 5.50 |
-| 36 | Janggun Lee | KAIST | [Ph.D. Student](https://cp.kaist.ac.kr/janggun.lee/) | 7 | 7 | 5.50 |
-| 37 | Takeshi Tsukada | Chiba University | [Professor](https://takeshi-tsukada.github.io/) | 10 | 7 | 5.50 |
-| 38 | Cyrus Omar | University of Michigan | [Assistant Professor of Computer Science and Engineering](https://web.eecs.umich.edu/~comar/) | 11 | 6 | 5.50 |
-| 39 | Xin Zhang 0035 | Peking University | [Assistant Professor](https://www.ai.pku.edu.cn/en/info/1458/2029.htm) | 13 | 6 | 5.50 |
-| 40 | Thibault Dardinier | EPFL | [Postdoctoral Researcher](https://dardinier.me/) | 8 | 8 | 5.48 |
-| 41 | Ranjit Jhala | University of California San Diego | [Professor, Computer Science and Engineering](https://profiles.ucsd.edu/ranjit.jhala) | 46 | 13 | 5.45 |
-| 42 | Chung-Kil Hur | Seoul National University | [Professor of Computer Science and Engineering](https://sf.snu.ac.kr/gil.hur/) | 27 | 8 | 5.33 |
-| 43 | Justin Hsu | Cornell University | [Associate Professor of Computer Science](https://www.cs.cornell.edu/people/justin-hsu) | 22 | 8 | 5.33 |
-| 44 | Amal Ahmed 0001 | Northeastern University | [Professor and Associate Dean for Graduate Programs](https://www.ccs.neu.edu/~amal/) | 25 | 7 | 5.33 |
-| 45 | Amir Kafshdar Goharshady | University of Oxford | [Professor of Computer Science](https://www.cs.ox.ac.uk/people/amir.goharshady/) | 14 | 7 | 5.33 |
-| 46 | Leonidas Lampropoulos | University of Maryland | [Assistant Professor of Computer Science](https://www.cs.umd.edu/people/leonidas) | 12 | 7 | 5.33 |
-| 47 | Ilya Sergey | National University of Singapore | [Associate Professor](https://www.comp.nus.edu.sg/cs/people/ilya/) | 22 | 8 | 5.25 |
-| 48 | Nadia Polikarpova | University of California San Diego | [Associate Professor, Computer Science and Engineering](https://profiles.ucsd.edu/nadezhda.polikarpova) | 21 | 10 | 5.08 |
-| 49 | Azalea Raad | Imperial College London | [Reader (Associate Professor) in Programming Languages](https://www.doc.ic.ac.uk/~azalea) | 20 | 11 | 5.00 |
-| 50 | Saman P. Amarasinghe | Massachusetts Institute of Technology | [Thomas and Gerd Perkins Professor of EECS](https://www.eecs.mit.edu/people/saman-amarasinghe/) | 28 | 8 | 5.00 |
+| 24 | Shriram Krishnamurthi | Brown University | [Professor of Computer Science](https://cs.brown.edu/people/faculty/sk/) | 21 | 9 | 6.50 |
+| 25 | Qirun Zhang | Georgia Institute of Technology | [Catherine M. and James E. Allchin Early Career Associate Professor](https://faculty.cc.gatech.edu/~qzhang414/) | 18 | 9 | 6.33 |
+| 26 | Umang Mathur 0001 | National University of Singapore | [Presidential Young Professor (Assistant Professor)](https://www.comp.nus.edu.sg/~umathur/) | 17 | 12 | 6.28 |
+| 27 | Konstantinos Mamouras | Rice University | [Assistant Professor of Computer Science](https://profiles.rice.edu/faculty/konstantinos-mamouras) | 11 | 7 | 6.00 |
+| 28 | Roland Meyer 0001 | TU Braunschweig | [Professor](https://www.tu-braunschweig.de/tcs/team/meyer) | 9 | 7 | 6.00 |
+| 29 | Dana Drachsler-Cohen | Technion | [Associate Professor, Faculty of Electrical and Computer Engineering](https://ddana.net.technion.ac.il/) | 6 | 6 | 6.00 |
+| 30 | P. Madhusudan | University of Illinois Urbana-Champaign | [Professor, Computer Science](https://ece.illinois.edu/about/directory/faculty/madhu) | 25 | 9 | 5.67 |
+| 31 | Martin T. Vechev | ETH Zurich | [Full Professor of Computer Science](https://inf.ethz.ch/people/person-detail.mvechev.html) | 51 | 7 | 5.67 |
+| 32 | Azadeh Farzan | University of Toronto | [Professor](https://www.cs.toronto.edu/~azadeh/) | 18 | 8 | 5.50 |
+| 33 | François Pottier | Inria | [Senior Researcher](https://gallium.inria.fr/~fpottier/) | 23 | 7 | 5.50 |
+| 34 | Cyrus Omar | University of Michigan | [Assistant Professor of Computer Science and Engineering](https://web.eecs.umich.edu/~comar/) | 11 | 6 | 5.50 |
+| 35 | Xin Zhang 0035 | Peking University | [Assistant Professor](https://www.ai.pku.edu.cn/en/info/1458/2029.htm) | 13 | 6 | 5.50 |
+| 36 | Ranjit Jhala | University of California San Diego | [Professor, Computer Science and Engineering](https://profiles.ucsd.edu/ranjit.jhala) | 46 | 13 | 5.45 |
+| 37 | Chung-Kil Hur | Seoul National University | [Professor of Computer Science and Engineering](https://sf.snu.ac.kr/gil.hur/) | 27 | 8 | 5.33 |
+| 38 | Justin Hsu | Cornell University | [Associate Professor of Computer Science](https://www.cs.cornell.edu/people/justin-hsu) | 22 | 8 | 5.33 |
+| 39 | Amal Ahmed 0001 | Northeastern University | [Professor and Associate Dean for Graduate Programs](https://www.ccs.neu.edu/~amal/) | 25 | 7 | 5.33 |
+| 40 | Amir Kafshdar Goharshady | University of Oxford | [Professor of Computer Science](https://www.cs.ox.ac.uk/people/amir.goharshady/) | 14 | 7 | 5.33 |
+| 41 | Leonidas Lampropoulos | University of Maryland | [Assistant Professor of Computer Science](https://www.cs.umd.edu/people/leonidas) | 12 | 7 | 5.33 |
+| 42 | Ilya Sergey | National University of Singapore | [Associate Professor](https://www.comp.nus.edu.sg/cs/people/ilya/) | 22 | 8 | 5.25 |
+| 43 | Nadia Polikarpova | University of California San Diego | [Associate Professor, Computer Science and Engineering](https://profiles.ucsd.edu/nadezhda.polikarpova) | 21 | 10 | 5.08 |
+| 44 | Azalea Raad | Imperial College London | [Reader (Associate Professor) in Programming Languages](https://www.doc.ic.ac.uk/~azalea) | 20 | 11 | 5.00 |
+| 45 | Saman P. Amarasinghe | Massachusetts Institute of Technology | [Thomas and Gerd Perkins Professor of EECS](https://www.eecs.mit.edu/people/saman-amarasinghe/) | 28 | 8 | 5.00 |
+| 46 | Armando Solar-Lezama | Massachusetts Institute of Technology | [Distinguished Professor of Computing and Professor of EECS](https://www.eecs.mit.edu/people/armando-solar-lezama/) | 30 | 7 | 5.00 |
+| 47 | Sebastian Erdweg | Karlsruhe Institute of Technology | [Professor and Head of the Programming Languages Group](https://pl.ipd.kit.edu/staff.php) | 22 | 5 | 5.00 |
+| 48 | Steve Zdancewic | University of Pennsylvania | [Schlein Family President's Distinguished Professor and Associate Chair](https://www.cis.upenn.edu/~stevez/) | 34 | 10 | 4.92 |
+| 49 | Joost-Pieter Katoen | RWTH Aachen University | [Universitätsprofessor](https://www.informatik.rwth-aachen.de/cms/informatik/forschung/forschungsbereiche/professuren-und-dozierende/~mtzv/univ-prof-dr-ir-dr-h-c-aau-joost/?lidx=1) | 13 | 8 | 4.92 |
+| 50 | Joseph Tassarotti | New York University | [Assistant Professor of Computer Science](https://cs.nyu.edu/dynamic/people/faculty/type/20/?q=Joseph+Tassarotti) | 19 | 13 | 4.87 |

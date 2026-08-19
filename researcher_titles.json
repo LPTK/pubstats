@@ -29,6 +29,12 @@
       "evidence_url": "https://www.cs.ox.ac.uk/people/amir.goharshady/",
       "verified_on": "2026-08-19"
     },
+    "Armando Solar-Lezama": {
+      "affiliation": "Massachusetts Institute of Technology",
+      "job_title": "Distinguished Professor of Computing and Professor of EECS",
+      "evidence_url": "https://www.eecs.mit.edu/people/armando-solar-lezama/",
+      "verified_on": "2026-08-19"
+    },
     "András Kovács": {
       "affiliation": "University of Gothenburg",
       "job_title": "Postdoctor",
@@ -160,7 +166,7 @@
     "Janggun Lee": {
       "affiliation": "KAIST",
       "job_title": "Ph.D. Student",
-      "evidence_url": "https://cp.kaist.ac.kr/janggun.lee/",
+      "evidence_url": "https://lee-janggun.github.io/",
       "verified_on": "2026-08-19"
     },
     "Jeehoon Kang": {
@@ -334,6 +340,12 @@
       "affiliation": "Massachusetts Institute of Technology",
       "job_title": "Thomas and Gerd Perkins Professor of EECS",
       "evidence_url": "https://www.eecs.mit.edu/people/saman-amarasinghe/",
+      "verified_on": "2026-08-19"
+    },
+    "Sebastian Erdweg": {
+      "affiliation": "Karlsruhe Institute of Technology",
+      "job_title": "Professor and Head of the Programming Languages Group",
+      "evidence_url": "https://pl.ipd.kit.edu/staff.php",
       "verified_on": "2026-08-19"
     },
     "Sharon Shoham": {
