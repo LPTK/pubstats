@@ -36,6 +36,9 @@ def parse_authors(pubs):
         f.close()
     # parse pubs and split into authors
     for pub in pubs:
+        nr_senior_authors = sum(name in aux_data for name in pub.authors)
+        if nr_senior_authors == 0:
+            nr_senior_authors = len(pub.authors)
         # basic statistics
         if not pub.year in total_pubs:
             total_pubs[pub.year] = 0
@@ -49,7 +52,7 @@ def parse_authors(pubs):
                     authors[name] = Author(name, aux_data2[name])
                 else:
                     authors[name] = Author(name, ('', '', ''))
-            authors[name].add_publication(pub.venue, pub.year, pub.title, pub.authors)
+            authors[name].add_publication(pub.venue, pub.year, pub.title, pub.authors, nr_senior_authors)
             if pub.year > max_year:
                 max_year = pub.year
     # now aggreate author data
@@ -141,7 +144,7 @@ def top_authors(authors, cons='', title='Top Authors', tname='templates/top-auth
             rel5 = 0.0
             for year in author.nr_authors_year:
                 median_data = median_data + author.nr_authors_year[year]
-                for nr in author.nr_authors_year[year]:
+                for nr in author.nr_senior_authors_year[year]:
                     rel += 1/nr
                     if year > current_year-5:
                         rel5 += 1/nr

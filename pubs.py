@@ -97,6 +97,7 @@ class Author():
         self.name = name
         self.years = {}
         self.nr_authors_year = {}
+        self.nr_senior_authors_year = {}
         self.venues = []
         self.normalized_pubs = {}
         self.pubs = {}
@@ -107,13 +108,17 @@ class Author():
             self.normalized_pubs[year] = 0
         self.normalized_pubs[year] += fraction
 
-    def add_publication(self, venue, year, title, authors):
+    def add_publication(self, venue, year, title, authors, nr_senior_authors=None):
+        if nr_senior_authors is None:
+            nr_senior_authors = len(authors)
         if not year in self.years:
             self.years[year] = 0
             self.nr_authors_year[year] = []
+            self.nr_senior_authors_year[year] = []
             self.pubs[year] = []
         self.years[year] += 1
         self.nr_authors_year[year].append(len(authors))
+        self.nr_senior_authors_year[year].append(nr_senior_authors)
         self.pubs[year].append(Pub(venue, title, authors, year))
 
         if not venue in self.venues:
