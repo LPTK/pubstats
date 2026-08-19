@@ -14,7 +14,11 @@ from pubs import Pub, Author, CONFERENCES, CONFERENCES_SHORT, AREA_TITLES
 # about interpretation).
 
 # break publications (on venue basis) into per-author statistics
-def parse_authors(pubs):
+def parse_authors(pubs, through_year=None):
+    # Rankings should compare complete calendar years. DBLP often contains one
+    # venue's current-year proceedings before the other venues are available.
+    if through_year is None:
+        through_year = date.today().year - 1
     authors = {}
     # Load aux data from cs rankings first
     aux_data = {}
@@ -36,6 +40,8 @@ def parse_authors(pubs):
         f.close()
     # parse pubs and split into authors
     for pub in pubs:
+        if pub.year > through_year:
+            continue
         # basic statistics
         if not pub.year in total_pubs:
             total_pubs[pub.year] = 0
