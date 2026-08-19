@@ -10,7 +10,22 @@ from pubs import Pub, Author, CONFERENCES, CONFERENCES_NUMBER
 
 MIN_PAPER_PAGES = 6
 
+NON_PAPER_TITLE_PATTERNS = (
+    re.compile(r'^panel\s*:', re.IGNORECASE),
+    re.compile(r'\(panel(?: session| discussion)?\)\.?$', re.IGNORECASE),
+    re.compile(r'^tutorial(?: notes)?\b', re.IGNORECASE),
+    re.compile(r'^a debate on\b', re.IGNORECASE),
+)
+
+def is_non_paper_title(title):
+    if title is None:
+        return False
+    title = ' '.join(title.split())
+    return any(pattern.search(title) for pattern in NON_PAPER_TITLE_PATTERNS)
+
 def get_nr_pages(pages, title, venue, year, onepage_venues, number = ''):
+    if is_non_paper_title(title):
+        return 0
     start = ''
     end = ''
     addon = 0
