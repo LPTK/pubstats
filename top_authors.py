@@ -105,7 +105,7 @@ def top_authors(authors, cons='', title='Top Authors', tname='templates/top-auth
 <td>{}</td>'''
     author_head = '''<thead>
 <tr>
-<th>Rank</th>
+<th class="sorttable_nosort">Rank</th>
 <th>Name</th>
 <th>Affiliation</th>
 <th>Total</th>

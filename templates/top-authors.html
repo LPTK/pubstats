@@ -69,5 +69,25 @@ background-color:#add8e6;
     <table id="authors" class="sortable">
         XXXCONTENTXXX
     </table>
+    <script>
+    (function() {
+        var table = document.getElementById('authors');
+
+        function updateRanks() {
+            var rows = table.tBodies[0].rows;
+            for (var i = 0; i < rows.length; i++) {
+                rows[i].cells[0].textContent = i + 1;
+            }
+        }
+
+        updateRanks();
+        var headers = table.tHead.rows[0].cells;
+        for (var i = 1; i < headers.length; i++) {
+            headers[i].addEventListener('click', function() {
+                window.setTimeout(updateRanks, 0);
+            });
+        }
+    })();
+    </script>
     </main>
 </body>
