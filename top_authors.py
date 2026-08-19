@@ -149,7 +149,7 @@ def top_authors(authors, cons='', title='Top Authors', tname='templates/top-auth
                     median_data5 = median_data5 +  author.nr_authors_year[year]
             med = median(median_data)
 
-            values.append(round(med))
+            values.append('{:g}'.format(med))
             values.append('{:.2f}'.format(rel))
 
             # summary of last 5 years
@@ -163,7 +163,7 @@ def top_authors(authors, cons='', title='Top Authors', tname='templates/top-auth
                 values.append(recent)
 
             if len(median_data5) != 0:
-                med5 = round(median(median_data5))
+                med5 = '{:g}'.format(median(median_data5))
             else:
                 med5 = ''
             values.append(med5)
