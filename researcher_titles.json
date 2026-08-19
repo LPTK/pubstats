@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "researchers": {
+    "Adam Chlipala": {
+      "affiliation": "Massachusetts Institute of Technology",
+      "job_title": "Arthur J. Conner (1888) Professor of Computer Science",
+      "evidence_url": "https://adam.chlipala.net/",
+      "verified_on": "2026-08-19"
+    },
+    "Alejandro Aguirre 0001": {
+      "affiliation": "Aarhus University",
+      "job_title": "Assistant Professor",
+      "evidence_url": "https://www.au.dk/en/alejandro%40cs.au.dk/"
+    },
+    "Amal Ahmed 0001": {
+      "affiliation": "Northeastern University",
+      "job_title": "Professor and Associate Dean for Graduate Programs",
+      "evidence_url": "https://www.ccs.neu.edu/~amal/",
+      "verified_on": "2026-08-19"
+    },
+    "Amin Timany": {
+      "affiliation": "Aarhus University",
+      "job_title": "Associate Professor",
+      "evidence_url": "https://www.au.dk/en/show/person/timany%40cs.au.dk"
+    },
+    "Amir Kafshdar Goharshady": {
+      "affiliation": "University of Oxford",
+      "job_title": "Professor of Computer Science",
+      "evidence_url": "https://www.cs.ox.ac.uk/people/amir.goharshady/",
+      "verified_on": "2026-08-19"
+    },
+    "András Kovács": {
+      "affiliation": "University of Gothenburg",
+      "job_title": "Postdoctor",
+      "evidence_url": "https://www.gu.se/en/about/find-staff/andraskovacs"
+    },
+    "Azadeh Farzan": {
+      "affiliation": "University of Toronto",
+      "job_title": "Professor",
+      "evidence_url": "https://www.cs.toronto.edu/~azadeh/",
+      "verified_on": "2026-08-19"
+    },
+    "Azalea Raad": {
+      "affiliation": "Imperial College London",
+      "job_title": "Reader (Associate Professor) in Programming Languages",
+      "evidence_url": "https://www.doc.ic.ac.uk/~azalea",
+      "verified_on": "2026-08-19"
+    },
+    "Benjamin C. Pierce": {
+      "affiliation": "University of Pennsylvania",
+      "job_title": "Henry Salvatori Professor",
+      "evidence_url": "https://www.cis.upenn.edu/~bcpierce/"
+    },
+    "Benjamin Lucien Kaminski": {
+      "affiliation": "Saarland University",
+      "job_title": "Professor",
+      "evidence_url": "https://gepris.dfg.de/gepris/person/521872947"
+    },
+    "Brigitte Pientka": {
+      "affiliation": "McGill University",
+      "job_title": "Full Professor",
+      "evidence_url": "https://www.cs.mcgill.ca/~bpientka/"
+    },
+    "Bruno C. d. S. Oliveira": {
+      "affiliation": "University of Hong Kong",
+      "job_title": "Associate Professor",
+      "evidence_url": "https://www.cs.hku.hk/people/academic-staff/bruno",
+      "verified_on": "2026-08-19"
+    },
+    "Chris Heunen": {
+      "affiliation": "University of Edinburgh",
+      "job_title": "Professor of Quantum Programming",
+      "evidence_url": "https://homepages.inf.ed.ac.uk/cheunen/"
+    },
+    "Chung-Kil Hur": {
+      "affiliation": "Seoul National University",
+      "job_title": "Professor of Computer Science and Engineering",
+      "evidence_url": "https://sf.snu.ac.kr/gil.hur/",
+      "verified_on": "2026-08-19"
+    },
+    "Cyrus Omar": {
+      "affiliation": "University of Michigan",
+      "job_title": "Assistant Professor of Computer Science and Engineering",
+      "evidence_url": "https://web.eecs.umich.edu/~comar/",
+      "verified_on": "2026-08-19"
+    },
+    "Dana Drachsler-Cohen": {
+      "affiliation": "Technion",
+      "job_title": "Associate Professor, Faculty of Electrical and Computer Engineering",
+      "evidence_url": "https://ddana.net.technion.ac.il/",
+      "verified_on": "2026-08-19"
+    },
+    "Deepak Garg 0001": {
+      "affiliation": "Max Planck Institute for Software Systems",
+      "job_title": "Tenured faculty",
+      "evidence_url": "https://people.mpi-sws.org/~dg/"
+    },
+    "Derek Dreyer": {
+      "affiliation": "Max Planck Institute for Software Systems",
+      "job_title": "Scientific Director",
+      "evidence_url": "https://www.mpi-sws.org/people/dreyer/",
+      "verified_on": "2026-08-19"
+    },
+    "François Pottier": {
+      "affiliation": "Inria",
+      "job_title": "Senior Researcher",
+      "evidence_url": "https://gallium.inria.fr/~fpottier/",
+      "verified_on": "2026-08-19"
+    },
+    "Fredrik Kjolstad": {
+      "affiliation": "Stanford University",
+      "job_title": "Assistant Professor of Computer Science",
+      "evidence_url": "https://profiles.stanford.edu/fredrik-kjoelstad?tab=bio",
+      "verified_on": "2026-08-19"
+    },
+    "Gagandeep Singh 0001": {
+      "affiliation": "University of Illinois Urbana-Champaign",
+      "job_title": "Assistant Professor",
+      "evidence_url": "https://grainger.illinois.edu/about/directory/faculty/ggnds"
+    },
+    "Gilles Barthe": {
+      "affiliation": "Max Planck Institute for Security and Privacy",
+      "job_title": "Scientific Director",
+      "evidence_url": "https://www.mpi-sp.org/barthe",
+      "verified_on": "2026-08-19"
+    },
+    "Giuseppe Castagna": {
+      "affiliation": "CNRS / Université Paris Cité / IRIF",
+      "job_title": "CNRS senior researcher at IRIF and director of IRIF",
+      "evidence_url": "https://www.ins2i.cnrs.fr/en/person/giuseppe-castagna"
+    },
+    "Graham Hutton": {
+      "affiliation": "University of Nottingham",
+      "job_title": "Professor of Computer Science",
+      "evidence_url": "https://www.nottingham.ac.uk/computerscience/people/graham.hutton"
+    },
+    "Hakjoo Oh": {
+      "affiliation": "Korea University",
+      "job_title": "Professor",
+      "evidence_url": "https://pure.korea.ac.kr/en/persons/hakjoo-oh"
+    },
+    "Hiroshi Unno 0001": {
+      "affiliation": "Tohoku University",
+      "job_title": "Professor",
+      "evidence_url": "https://www.riec.tohoku.ac.jp/~unno/",
+      "verified_on": "2026-08-19"
+    },
+    "Ilya Sergey": {
+      "affiliation": "National University of Singapore",
+      "job_title": "Associate Professor",
+      "evidence_url": "https://www.comp.nus.edu.sg/cs/people/ilya/",
+      "verified_on": "2026-08-19"
+    },
+    "Isil Dillig": {
+      "affiliation": "University of Texas at Austin",
+      "job_title": "Professor",
+      "evidence_url": "https://www.cs.utexas.edu/people/faculty-researchers/isil-dillig",
+      "verified_on": "2026-08-19"
+    },
+    "Janggun Lee": {
+      "affiliation": "KAIST",
+      "job_title": "Ph.D. Student",
+      "evidence_url": "https://cp.kaist.ac.kr/janggun.lee/",
+      "verified_on": "2026-08-19"
+    },
+    "Jeehoon Kang": {
+      "affiliation": "FuriosaAI",
+      "job_title": "Chief Research Officer",
+      "evidence_url": "https://www.linkedin.com/posts/furiosaai_were-thrilled-to-welcome-jeehoon-kang-as-activity-7358498896513323008-0mqa",
+      "verified_on": "2026-08-19"
+    },
+    "Jonathan Immanuel Brachthäuser": {
+      "affiliation": "University of Tübingen",
+      "job_title": "Full Professor",
+      "evidence_url": "https://se.informatik.uni-tuebingen.de/team/brachthaeuser/",
+      "verified_on": "2026-08-19"
+    },
+    "Justin Hsu": {
+      "affiliation": "Cornell University",
+      "job_title": "Associate Professor of Computer Science",
+      "evidence_url": "https://www.cs.cornell.edu/people/justin-hsu",
+      "verified_on": "2026-08-19"
+    },
+    "Joost-Pieter Katoen": {
+      "affiliation": "RWTH Aachen University",
+      "job_title": "Universitätsprofessor",
+      "evidence_url": "https://www.informatik.rwth-aachen.de/cms/informatik/forschung/forschungsbereiche/professuren-und-dozierende/~mtzv/univ-prof-dr-ir-dr-h-c-aau-joost/?lidx=1"
+    },
+    "Joseph Tassarotti": {
+      "affiliation": "New York University",
+      "job_title": "Assistant Professor of Computer Science",
+      "evidence_url": "https://cs.nyu.edu/dynamic/people/faculty/type/20/?q=Joseph+Tassarotti"
+    },
+    "Jules Jacobs": {
+      "affiliation": "Jane Street",
+      "job_title": "Visiting Researcher",
+      "evidence_url": "https://julesjacobs.com/",
+      "verified_on": "2026-08-19"
+    },
+    "Konstantinos Mamouras": {
+      "affiliation": "Rice University",
+      "job_title": "Assistant Professor of Computer Science",
+      "evidence_url": "https://profiles.rice.edu/faculty/konstantinos-mamouras",
+      "verified_on": "2026-08-19"
+    },
+    "Klaus Ostermann": {
+      "affiliation": "University of Tübingen",
+      "job_title": "Professor",
+      "evidence_url": "https://fit.uni-tuebingen.de/Portfolio/Details?id=1514"
+    },
+    "Lars Birkedal": {
+      "affiliation": "Aarhus University",
+      "job_title": "Professor",
+      "evidence_url": "https://www.au.dk/en/birkedal%40cs.au.dk/",
+      "verified_on": "2026-08-19"
+    },
+    "Leonidas Lampropoulos": {
+      "affiliation": "University of Maryland",
+      "job_title": "Assistant Professor of Computer Science",
+      "evidence_url": "https://www.cs.umd.edu/people/leonidas",
+      "verified_on": "2026-08-19"
+    },
+    "Lionel Parreaux": {
+      "affiliation": "HKUST",
+      "job_title": "Assistant Professor",
+      "evidence_url": "https://facultyprofiles.hkust.edu.hk/profiles.php?profile=lionel-parreaux",
+      "verified_on": "2026-08-19"
+    },
+    "Loris D'Antoni": {
+      "affiliation": "University of California San Diego",
+      "job_title": "Professor",
+      "evidence_url": "https://cseweb.ucsd.edu/~ldantoni/",
+      "verified_on": "2026-08-19"
+    },
+    "Martin T. Vechev": {
+      "affiliation": "ETH Zurich",
+      "job_title": "Full Professor of Computer Science",
+      "evidence_url": "https://inf.ethz.ch/people/person-detail.mvechev.html",
+      "verified_on": "2026-08-19"
+    },
+    "Martin Elsman": {
+      "affiliation": "University of Copenhagen",
+      "job_title": "Professor",
+      "evidence_url": "https://elsman.com/"
+    },
+    "Michael Carbin": {
+      "affiliation": "Massachusetts Institute of Technology",
+      "job_title": "Associate Professor",
+      "evidence_url": "https://people.csail.mit.edu/mcarbin/"
+    },
+    "Michael Sammler": {
+      "affiliation": "Institute of Science and Technology Austria (ISTA)",
+      "job_title": "Assistant Professor",
+      "evidence_url": "https://ista.ac.at/de/forschung/sammler-group/"
+    },
+    "Nadia Polikarpova": {
+      "affiliation": "University of California San Diego",
+      "job_title": "Associate Professor, Computer Science and Engineering",
+      "evidence_url": "https://profiles.ucsd.edu/nadezhda.polikarpova",
+      "verified_on": "2026-08-19"
+    },
+    "Nicolas Tabareau": {
+      "affiliation": "Inria",
+      "job_title": "Inria Senior Researcher",
+      "evidence_url": "https://ntabarea.gitlabpages.inria.fr/tabareauwebpage/"
+    },
+    "Nicolas Wu": {
+      "affiliation": "Imperial College London",
+      "job_title": "Professor of Computer Science",
+      "evidence_url": "https://www.imperial.ac.uk/computing/people/academic-staff/",
+      "verified_on": "2026-08-19"
+    },
+    "Ningning Xie": {
+      "affiliation": "University of Toronto",
+      "job_title": "Assistant Professor",
+      "evidence_url": "https://www.artsci.utoronto.ca/about/glance/new-faculty/2023-24/ningning-xie",
+      "verified_on": "2026-08-19"
+    },
+    "P. Madhusudan": {
+      "affiliation": "University of Illinois Urbana-Champaign",
+      "job_title": "Professor, Computer Science",
+      "evidence_url": "https://ece.illinois.edu/about/directory/faculty/madhu",
+      "verified_on": "2026-08-19"
+    },
+    "Peter Müller 0001": {
+      "affiliation": "ETH Zurich",
+      "job_title": "Full Professor",
+      "evidence_url": "https://www.bi.id.ethz.ch/personensuche/personenDetail.view?lang=en&pid=1B591",
+      "verified_on": "2026-08-19"
+    },
+    "Philipp Schuster": {
+      "affiliation": "University of Tübingen",
+      "job_title": "Researcher",
+      "evidence_url": "https://se.informatik.uni-tuebingen.de/team/schuster/",
+      "verified_on": "2026-08-19"
+    },
+    "Qirun Zhang": {
+      "affiliation": "Georgia Institute of Technology",
+      "job_title": "Catherine M. and James E. Allchin Early Career Associate Professor",
+      "evidence_url": "https://faculty.cc.gatech.edu/~qzhang414/",
+      "verified_on": "2026-08-19"
+    },
+    "Ranjit Jhala": {
+      "affiliation": "University of California San Diego",
+      "job_title": "Professor, Computer Science and Engineering",
+      "evidence_url": "https://profiles.ucsd.edu/ranjit.jhala",
+      "verified_on": "2026-08-19"
+    },
+    "Robbert Krebbers": {
+      "affiliation": "Radboud University",
+      "job_title": "Professor of Software Science",
+      "evidence_url": "https://www.ru.nl/en/people/krebbers-r-j",
+      "verified_on": "2026-08-19"
+    },
+    "Roland Meyer 0001": {
+      "affiliation": "TU Braunschweig",
+      "job_title": "Professor",
+      "evidence_url": "https://www.tu-braunschweig.de/tcs/team/meyer",
+      "verified_on": "2026-08-19"
+    },
+    "Rupak Majumdar": {
+      "affiliation": "Max Planck Institute for Software Systems",
+      "job_title": "Scientific Director",
+      "evidence_url": "https://www.mpi-sws.org/people/rupak/",
+      "verified_on": "2026-08-19"
+    },
+    "Sam Lindley": {
+      "affiliation": "University of Edinburgh",
+      "job_title": "Reader in Programming Language Design and Implementation",
+      "evidence_url": "https://people.inf.ed.ac.uk/lfcs/",
+      "verified_on": "2026-08-19"
+    },
+    "Saman P. Amarasinghe": {
+      "affiliation": "Massachusetts Institute of Technology",
+      "job_title": "Thomas and Gerd Perkins Professor of EECS",
+      "evidence_url": "https://www.eecs.mit.edu/people/saman-amarasinghe/",
+      "verified_on": "2026-08-19"
+    },
+    "Sharon Shoham": {
+      "affiliation": "Tel Aviv University",
+      "job_title": "Professor",
+      "evidence_url": "https://www.cs.tau.ac.il/~sharonshoham/"
+    },
+    "Shriram Krishnamurthi": {
+      "affiliation": "Brown University",
+      "job_title": "Professor of Computer Science",
+      "evidence_url": "https://cs.brown.edu/people/faculty/sk/",
+      "verified_on": "2026-08-19"
+    },
+    "Simon Oddershede Gregersen": {
+      "affiliation": "CISPA Helmholtz Center for Information Security",
+      "job_title": "Tenure-Track Faculty",
+      "evidence_url": "https://simongregersen.com/"
+    },
+    "Stephanie Weirich": {
+      "affiliation": "University of Pennsylvania",
+      "job_title": "ENIAC President's Distinguished Professor of Computer and Information Science",
+      "evidence_url": "https://www.cis.upenn.edu/~sweirich/",
+      "verified_on": "2026-08-19"
+    },
+    "Steve Zdancewic": {
+      "affiliation": "University of Pennsylvania",
+      "job_title": "Schlein Family President's Distinguished Professor and Associate Chair",
+      "evidence_url": "https://www.cis.upenn.edu/~stevez/"
+    },
+    "Taro Sekiyama": {
+      "affiliation": "National Institute of Informatics",
+      "job_title": "Associate Professor",
+      "evidence_url": "https://www.nii.ac.jp/en/faculty/architecture/sekiyama_taro/"
+    },
+    "Thomas W. Reps": {
+      "affiliation": "University of Wisconsin-Madison",
+      "job_title": "J. Barkley Rosser Professor & Rajiv and Ritu Batra Chair Emeritus",
+      "evidence_url": "https://pages.cs.wisc.edu/~reps/reps-cv.pdf",
+      "verified_on": "2026-08-19"
+    },
+    "Takeshi Tsukada": {
+      "affiliation": "Chiba University",
+      "job_title": "Professor",
+      "evidence_url": "https://takeshi-tsukada.github.io/",
+      "verified_on": "2026-08-19"
+    },
+    "Thibault Dardinier": {
+      "affiliation": "EPFL",
+      "job_title": "Postdoctoral Researcher",
+      "evidence_url": "https://dardinier.me/",
+      "verified_on": "2026-08-19"
+    },
+    "Ugo Dal Lago": {
+      "affiliation": "University of Bologna",
+      "job_title": "Professor",
+      "evidence_url": "https://udallago.github.io/"
+    },
+    "Umang Mathur 0001": {
+      "affiliation": "National University of Singapore",
+      "job_title": "Presidential Young Professor (Assistant Professor)",
+      "evidence_url": "https://www.comp.nus.edu.sg/~umathur/",
+      "verified_on": "2026-08-19"
+    },
+    "Viktor Vafeiadis": {
+      "affiliation": "Max Planck Institute for Software Systems",
+      "job_title": "Tenured faculty",
+      "evidence_url": "https://people.mpi-sws.org/~viktor/"
+    },
+    "William J. Bowman": {
+      "affiliation": "University of British Columbia",
+      "job_title": "Assistant Professor",
+      "evidence_url": "https://www.cs.ubc.ca/people/faculty?name=&order=field_person_job_title&research_groups=All&sort=desc"
+    },
+    "Xin Zhang 0035": {
+      "affiliation": "Peking University",
+      "job_title": "Assistant Professor",
+      "evidence_url": "https://www.ai.pku.edu.cn/en/info/1458/2029.htm",
+      "verified_on": "2026-08-19"
+    },
+    "Yizhou Zhang 0001": {
+      "affiliation": "University of Waterloo",
+      "job_title": "Assistant Professor",
+      "evidence_url": "https://uwaterloo.ca/computer-science/about/people/yizhou",
+      "verified_on": "2026-08-19"
+    },
+    "Zachary Kincaid": {
+      "affiliation": "Princeton University",
+      "job_title": "Associate Professor of Computer Science",
+      "evidence_url": "https://engineering.princeton.edu/faculty/zachary-kincaid"
+    },
+    "Zhendong Su 0001": {
+      "affiliation": "ETH Zurich",
+      "job_title": "Full Professor",
+      "evidence_url": "https://people.inf.ethz.ch/suz/",
+      "verified_on": "2026-08-19"
+    },
+    "Zhong Shao 0001": {
+      "affiliation": "Yale University",
+      "job_title": "Thomas L. Kempner Professor of Computer Science",
+      "evidence_url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/zhong-shao",
+      "verified_on": "2026-08-19"
+    },
+    "Éric Tanter": {
+      "affiliation": "Universidad de Chile",
+      "job_title": "Profesor Titular",
+      "evidence_url": "https://dcc.uchile.cl/pregrado/academico/etanter"
+    }
+  }
+}
